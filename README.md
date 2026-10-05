@@ -24,7 +24,7 @@ This repository documents a learning path from **Python basics → practice → 
 - `if-elif-else`
 - Loops
 
-### 3. Data Structures
+### 3. Built-in Data Structures
 - Strings
 - Lists
 - Tuples
