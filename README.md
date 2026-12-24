@@ -1,4 +1,4 @@
-# Python Programming Mastery 🐍
+# Python Programming 🐍
 
 A structured Python learning repository covering **Python fundamentals, problem-solving practice, file handling, interview preparation, and practical projects**.
 
@@ -88,13 +88,10 @@ The repository also covers:
 
 Python provides the foundation for:
 
-- Data Science
-- Machine Learning
 - Artificial Intelligence
+- Machine Learning
 - Deep Learning
 - Generative AI
-- Backend/Web Development
-- Cloud
 
 ---
 
